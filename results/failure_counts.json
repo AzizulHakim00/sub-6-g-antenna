@@ -1,0 +1,20 @@
+{
+  "point_vbpso": {
+    "nonpassive": 232,
+    "other": 1,
+    "DLL_import": 3
+  },
+  "phase_b": {
+    "nonpassive": 126,
+    "DLL_import": 3,
+    "startup": 2,
+    "manual_interruption": 1
+  },
+  "phase_c1": {
+    "resource_guard": 1
+  },
+  "phase_c2": {
+    "manual_interruption": 1,
+    "resource_guard": 6
+  }
+}
