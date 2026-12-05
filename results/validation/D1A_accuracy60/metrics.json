@@ -1,0 +1,15 @@
+{
+  "band1_worst_db": -9.60073204414347,
+  "band1_worst_GHz": 3.5759999752044678,
+  "band1_passes": false,
+  "band1_coverage_pct": 70.29975836389373,
+  "band2_worst_db": -6.59836408880656,
+  "band2_worst_GHz": 5.4,
+  "band2_passes": false,
+  "band2_coverage_pct": 81.17803505001373,
+  "s11_3p5_db": -10.423950422609474,
+  "s11_5p7_db": -15.035702526028507,
+  "s11_5p8_db": -15.556914270815573,
+  "fitness": -6.59836408880656,
+  "both_bands_pass": false
+}
