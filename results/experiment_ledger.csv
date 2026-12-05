@@ -1,0 +1,15 @@
+stage,planned,valid,lower_worst_db,upper_worst_db,lower_coverage_pct,upper_coverage_pct,combined_pct,mesh_cells,both_bands_pass,status,evidence
+baseline,,,,,,,,,,point_baseline_failed,chat_and_log
+point_vbpso,1300,,-0.541342,-2.590166,17.5115,31.2554,25.7578,,false,point_targets_passed_broadband_failed,original_export_and_broadband_reference
+phase_a,75,73,-4.730289,-5.053450,0,50.587077,30.352246,,false,completed_two_rejections,terminal_summary
+phase_b,1300,,-9.542539,-10.148589,69.554322,100,87.821729,,false,completed_upper_pass,original_export
+phase_c1,49,49,-10.442097,-9.638584,100,98.265142,98.959085,,false,completed_lower_pass,original_export
+phase_c2,56,56,-10.167304,-9.836815,100,99.237844,99.542707,129402,false,completed_nominal_only,original_export_and_M0_reproduction
+M0,1,1,-10.167304,-9.836815,100,99.237844,99.542707,129402,false,baseline_reproduced,phase_d1_terminal
+M1,1,1,-9.452303,-8.550334,69.432392,93.799435,84.052618,314496,false,mesh_sensitive,export_and_screenshot
+M2,1,1,-9.667353,-8.063503,76.654823,91.141160,85.346625,,false,mesh_count_unverified,export
+M3,1,1,-9.559552,-6.619533,68.036872,81.202476,75.936234,,false,mesh_count_unverified,export
+D1A_accuracy60,1,1,-9.600732,-6.598364,70.299758,81.178035,76.826724,,false,accuracy_test,export
+D1A_normalized50,1,1,-9.554935,-6.604062,68.521160,81.252585,76.160015,,false,normalization_test,export
+D1B_initial,,,,,,,,1855620,,adaptive_failure_displayed_count_not_pass_mapped,screenshot
+D1B_rerun,1,1,-9.838821,-6.560945,82.590686,81.919323,82.187868,,false,current_run_only_convergence_pending,export_and_screenshot

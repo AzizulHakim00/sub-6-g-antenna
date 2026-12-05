@@ -1,0 +1,23 @@
+{
+  "band1_worst_db": -4.730288992214017,
+  "band1_worst_GHz": 3.7,
+  "band1_passes": false,
+  "band1_coverage_pct": 0,
+  "band2_worst_db": -5.0534502485168,
+  "band2_worst_GHz": 5.4,
+  "band2_passes": false,
+  "band2_coverage_pct": 50.5870772935026,
+  "s11_3p5_db": -6.531102057510205,
+  "s11_5p7_db": -10.96167766272574,
+  "s11_5p8_db": -18.933324794551986,
+  "fitness": -4.730288992214017,
+  "both_bands_pass": false,
+  "key": "9c683ccdc6f720234e0cc10b6550cf9d6c301fac815d66a9d0f8a3565c93ca75",
+  "pixel_sha256": "d4201ff9970ba31957771812fd208ebc4999a37d75ccca8831cdb56853576012",
+  "substrate_h_mm": 1.524,
+  "patch_x_length_mm": 8.95,
+  "patch_y_width_mm": 9.85,
+  "metal_cells": 395,
+  "seconds": 65.71,
+  "synthetic": false
+}
