@@ -1,8 +1,20 @@
 # PDG836 — Sub-6 GHz pixelated defected-ground antenna research
+## Latest checkpoint — December 10, 2026
+
+**FF3 is the provisional reference, not a validated final antenna.** Explicit low-reflection PML yields 1.356% far-field power discrepancy (0.059 dB) at 3.5 GHz and <0.594% maximum power residual across ten monitors. Bare three-band coverage 83.40%; preliminary ideal matching predicts 100% coverage with worst S11 -11.529 dB; physical matching and two adaptive frequencies remain unresolved. B3 (7–8 GHz) is above sub-6 GHz and is a later engineering target.
+
+- [Current checkpoint and next steps](docs/RESEARCH_CHECKPOINT_2026-12-10.md)
+- [FF3 power audit](results/2026-12-10/FF3_power_audit.csv)
+- [G1 C19 matrix](results/2026-12-10/G1/C19_pixel_matrix.csv)
+- [G1 potential corner contacts](results/2026-12-10/G1/corner_candidates.csv)
+
+Next: inspect actual CST PEC-wire warning locations; do not modify or rerun FF3 yet. Raw evidence archives require separate synchronization. The original description below is retained as historical context.
+
+---
 
 Research archive for a compact single-port dual-band antenna, inspired by [Ullah et al., Scientific Reports (2022)](https://doi.org/10.1038/s41598-022-15604-w). This is a modified design, not an exact reproduction.
 
-**Current status:** preliminary impedance optimization completed; adaptive mesh convergence audit pending. No fabricated or measured performance is claimed.
+**Historical status (prior to December 10 checkpoint):** preliminary impedance optimization completed; adaptive mesh convergence audit pending. No fabricated or measured performance is claimed.
 
 ## Targets and results
 
