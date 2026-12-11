@@ -1,5 +1,5 @@
 stage,category,scope,lower_worst_db,upper_worst_db,lower_coverage_pct,upper_coverage_pct,dual_weighted_coverage_pct,mesh_cells,status,evidence
-initial_pixelated,optimization,point_only,,,,,,,,baseline_point_values_in_history,docs/RESEARCH_HISTORY.md
+initial_pixelated,optimization,point_only,,,,,,,baseline_point_values_in_history,docs/RESEARCH_HISTORY.md
 point_vbpso,optimization,point_then_band_audit,-0.541342,-2.590166,17.5115,31.2554,25.7578,,point_pass_band_fail,results/experiment_ledger.csv
 A,geometry,dual,-4.730289,-5.053450,0,50.587077,30.352246,,screening,results/experiment_ledger.csv
 B,optimization,dual,-9.542539,-10.148589,69.554322,100,87.821729,,screening,results/experiment_ledger.csv
@@ -15,12 +15,12 @@ D1B_initial,adaptive,dual,,,,,,1855620,failed_count_not_pass_mapped,results/expe
 D1B_rerun,adaptive,dual,-9.838821,-6.560945,82.590686,81.919323,82.187868,,not_final,results/experiment_ledger.csv
 D1C.3,frequency_domain,dual,-10.148520,-5.687495,100,76.382466,85.8294796,324875,discrete_checks_only,docs/RESEARCH_CHECKPOINT_2026-12-08.md
 D2_G00,geometry,dual,-10.0104,-5.8641,100,77.5387,86.52322,,seed_13_candidates_no_pass,docs/RESEARCH_CHECKPOINT_2026-12-08.md
-D3_Local20,topology,dual_plus_B3,,,,,,,completed_archive_available,D3_Local20_Results.zip
-D4C_C19,topology,dual_plus_B3,,,,,,,provisional_geometry_three_band_coverage_93.6582,D4C_Results_20261209_022119_63b7ef64.zip
-D5A,feed,dual_plus_B3,,,,,,,retained_C19,D5A_Results_20261209_141419_15933436.zip
+D3_Local20,topology,dual_plus_B3,-10.101789,-6.006026,100,78.336409,87.001845,,P13_best_constrained_no_bare_pass,D3_Local20_Results.zip
+D4C_C19,topology,dual_plus_B3,-10.152522,-6.132298,100,78.860791,87.316475,,provisional_geometry_three_band_coverage_93.6582,D4C_Results_20261209_022119_63b7ef64.zip
+D5A,feed,dual_plus_B3,-10.152522,-6.132298,100,78.860781,87.316469,,F00_reference_retained_C19,D5A_Results_20261209_141419_15933436.zip
 D5B3,ideal_CST_circuit,dual_plus_B3,-11.6847,-10.7395,100,100,100,,historical_ideal_not_physical,PDG836_D5B3_Circuit_Validation.zip
 D5B4,component_screen,dual_plus_B3,,,,,,,provisional,PDG836_D5B4_Hybrid_Validation.zip
-E1_M0_to_M4,mesh,dual_plus_B3,,,,,,,M4_original_material_adaptive_pass_not_corrected_model,E1E2_M4_Results_20261210_134929_715d6038.zip
+E1_M0_to_M4,mesh,dual_plus_B3,-10.350131,-5.915595,100,77.521113,86.512668,,M4_original_material_adaptive_pass_not_corrected_model,E1E2_M4_Results_20261210_134929_715d6038.zip
 MAT1,material,dual_plus_B3,,,,,,,corrected_dielectric_three_band_coverage_93.31,docs/RESEARCH_CHECKPOINT_2026-12-10.md
 FF1,boundary,dual_plus_B3,,,,,,534828,three_band_coverage_93.92_radiation_inconsistent,docs/RESEARCH_CHECKPOINT_2026-12-10.md
 FF3,boundary,dual,-7.505928,-7.845038,35.9152,90.6315,68.74498,651702,provisional_bare_fail_partial_adaptive,docs/RESEARCH_CHECKPOINT_2026-12-10.md
