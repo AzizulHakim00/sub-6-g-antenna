@@ -1,0 +1,7 @@
+frequency_GHz,peak_gain_dBi,provenance
+3.3,2.141,recorded_CST_monitor
+3.5,2.380,recorded_CST_monitor
+3.7,2.394,recorded_CST_monitor
+5.4,2.589,recorded_CST_monitor
+5.7,2.781,recorded_CST_monitor
+6.0,,not_collected
