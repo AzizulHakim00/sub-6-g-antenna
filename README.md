@@ -22,6 +22,8 @@ FF3 is the **provisional numerical reference, not a validated final antenna**. T
 - [Current authoritative research handover](docs/HANDOVER_2026-12-11.md)
 - [Windows workstation paths and safe inventory instructions](docs/LOCAL_WORKSPACE.md)
 - [Full run register through December 11](results/2026-12-11/run_register.csv)
+- [54 candidate-level archived metrics](results/2026-12-11/candidate_metrics_D3_D4C_D5A_E1.csv)
+- [Current continuation guide](docs/NEXT_STEPS.md)
 - [Portable backup checksum and contents](docs/CONTINUITY_BACKUP.md)
 - [Manuscript structure and status](manuscript/README.md)
 - [Read-only inventory script](scripts/inventory_workspace.ps1)
