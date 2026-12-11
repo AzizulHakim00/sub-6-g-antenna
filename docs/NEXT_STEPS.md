@@ -1,3 +1,14 @@
+# Current continuation guide — 2026-12-11
+
+**Do not start a new CST run now.** The old D1B.2 instructions below are retained for provenance, not execution. Read [canonical handover](HANDOVER_2026-12-11.md), [local workspace](LOCAL_WORKSPACE.md), [run register](../results/2026-12-11/run_register.csv), [54 candidate metrics](../results/2026-12-11/candidate_metrics_D3_D4C_D5A_E1.csv), [backup receipt](CONTINUITY_BACKUP.md) and [manuscript index](../manuscript/README.md).
+
+Current goal: 3.3–3.7 and 5.4–6.0 GHz throughout <= -10 dB. No B3 constraint. First compare existing raw S11 and corresponding settings, preserving source files. If none meets both bands with reliable corrected settings, document the gap and assess the existing matching network separately; do not restart global optimization. FF3 is provisional (partial convergence, bare failure); D6 is ideal prediction. Final comprehensive run only after final configuration is chosen and verified. See handover for acceptance gates and exact status.
+
+Historical note: the 54 rows extracted from D3, D4C, D5A and E1 raw archived metrics on December 11 are all bare non-passes for the reconfirmed full two-band spec under their own respective configurations. Values are rounded to six decimals; weighted coverage recomputed from archived percentages. They do not constitute a new solve or identical-setting comparison.
+
+---
+
+## Historical D1B.2 continuation (superseded)
 # Continuation guide — resume at D1B.2
 
 **Do not rerun the original 1300-position optimizer or failed D1 automated sweep.** The current task is read-only adaptive convergence evidence collection.
